@@ -10,4 +10,3 @@ COPY . /var/www/html/
 EXPOSE 10000
 
 CMD ["apache2-foreground"]
-botei assim
